@@ -22,8 +22,7 @@ Generally:
 4) Open a terminal on the Ubuntu desktop running from the usb stick
 5) sudo apt install ansible
 6) cd Downloads
-7) sudo chmod +x ./ngobox
-8) ./ngobox
+7) sh ngobox
 
 At that point you should be off and running, with the install script asking you for IP addresses and emails for your server.  When it finishes, you should be able to go to whatever subdomain you set up and log into Nextcloud.  You'll want to upload the password files that the installation created to your Nextcloud folder, otherwise they'll be lost when you reboot from the usb stick, and email yourself the Nextcloud admin password from some sort of web mail you can log into from the Ubuntu desktop.
 
