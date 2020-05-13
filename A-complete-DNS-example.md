@@ -1,6 +1,6 @@
 Here's a complete DNS example for all of these things that you can use as a checklist when setting up your own server. Beyond what was there before for your existing website, you should have...
 
-1) A CAA record (grants permission for the listed SSL certificate authorities to issue SSL keys for your site(s). As shown below, you can have more than one if you need more than one, if for instance you use multiple different cloud services...
+1) A CAA record (grants permission for the listed SSL certificate authorities to issue SSL keys for your site(s). As shown below, you can have more than one if you need more than one, if for instance you use multiple different cloud services. We're using <a href="https://letsencrypt.org/" target="_blank">Letsencrypt</a> for their free SSL certificate service so you need that one listed at least.  If you have other sites/services using certificates from different authorities, add more CAA records.
 
 ![img](https://i.imgur.com/Bkp9hoq.png)
 
