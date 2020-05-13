@@ -26,9 +26,9 @@ Here's a complete DNS example for all of these things that you can use as a chec
 
 ![img](https://i.imgur.com/QsuPfbt.png)
 
-6) The TXT record for SPF that AWS SES gave you to comply with SPF verification (says mail from amazonses.com should be considered valid for mail.yourdomain.net, because amazonses.com is authorized to send your mail)
+6) The TXT record for SPF that AWS SES gave as an example to comply with SPF verification (says mail from amazonses.com should be considered valid for mail.yourdomain.net, because amazonses.com is authorized to send your mail)
 
-![img](https://i.imgur.com/Gs39KdA.png)
+![img](https://i.imgur.com/KbXgpJB.png)
 
 7) The "feedback" MX record that AWS SES gave you for your "custom mail from domain."  If you are using Gsuite or Outlook.com or some other service for your email accounts, you can just put this in as a lower priority than your primary mail service's MX records.  Gsuite tells you to put theirs at 1, 5, and 10, so putting the AWS SES one at 20 will ensure that incoming mail goes to Google's servers first.  A higher number is lower priority.
 
